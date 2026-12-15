@@ -295,3 +295,20 @@ h3:focus-visible, .h3:focus-visible {
     transform: scale(1.08);         /* ~8% bigger — tune 1.05–1.12 */
     color: var(--global-heading-hover-color, var(--global-link-color-hover));
 }
+
+
+
+/* ---- .publication-item zoom-on-hover (matches h3) ---- */
+.publication-item {
+    display: inline-block;
+    transform-origin: left center;
+    transition: transform 0.2s ease-in-out,
+                color 0.2s ease-in-out;
+    will-change: transform;
+}
+
+.publication-item:hover,
+.publication-item:focus-visible {
+    transform: scale(1.08);
+    color: var(--global-heading-hover-color, var(--global-link-color-hover));
+}

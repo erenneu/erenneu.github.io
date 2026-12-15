@@ -105,6 +105,11 @@
   hyphenate-limit-chars: 6 3 2 !important;
 }
 
-
+@media (min-width: 80em) {
+    .sidebar {
+        max-width: 900 !important;
+        /* padding-right: 0; */
+    }
+}
 
 

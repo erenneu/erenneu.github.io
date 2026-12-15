@@ -8,6 +8,7 @@
    sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 // @import "theme/{{ site.site_theme | default: 'default' }}";
+@import "theme/dec";
 
 @import
     "vendor/breakpoint/breakpoint",
@@ -41,19 +42,19 @@
     "vendor/font-awesome/brands"
 ;
 
-{% assign m = site.time | date: "%m" %}
-{% case m %}
-  {% when "01" %}{% assign theme = "jan" %}
-  {% when "02" %}{% assign theme = "feb" %}
-  {% when "03" %}{% assign theme = "mar" %}
-  {% when "04" %}{% assign theme = "apr" %}
-  {% when "05" %}{% assign theme = "may" %}
-  {% when "06" %}{% assign theme = "jun" %}
-  {% when "07" %}{% assign theme = "jul" %}
-  {% when "08" %}{% assign theme = "aug" %}
-  {% when "09" %}{% assign theme = "sep" %}
-  {% when "10" %}{% assign theme = "oct" %}
-  {% when "11" %}{% assign theme = "nov" %}
-  {% when "12" %}{% assign theme = "dec" %}
-{% endcase %}
-@import "theme/{{ theme }}";
+// {% assign m = site.time | date: "%m" %}
+// {% case m %}
+//   {% when "01" %}{% assign theme = "jan" %}
+//   {% when "02" %}{% assign theme = "feb" %}
+//   {% when "03" %}{% assign theme = "mar" %}
+//   {% when "04" %}{% assign theme = "apr" %}
+//   {% when "05" %}{% assign theme = "may" %}
+//   {% when "06" %}{% assign theme = "jun" %}
+//   {% when "07" %}{% assign theme = "jul" %}
+//   {% when "08" %}{% assign theme = "aug" %}
+//   {% when "09" %}{% assign theme = "sep" %}
+//   {% when "10" %}{% assign theme = "oct" %}
+//   {% when "11" %}{% assign theme = "nov" %}
+//   {% when "12" %}{% assign theme = "dec" %}
+// {% endcase %}
+// @import "theme/{{ theme }}";

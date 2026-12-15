@@ -757,4 +757,91 @@ h3:focus-visible, .h3:focus-visible {
 }
 
 
+/* ==========================================================================
+   TAXONOMY TAGS — same hover animation as links
+   ========================================================================== */
+
+.page__taxonomy {
+    display     : flex;
+    flex-wrap   : wrap;
+    gap         : 0.4em;
+    align-items : center;
+
+    strong {
+        font-weight : 600;
+        color       : var(--global-text-color, #{$dark-gray});
+    }
+}
+
+.page__taxonomy-item {
+    display           : inline-block;
+    padding           : 0.2em 0.6em;
+    border            : 1px solid var(--global-border-color, #{$lighter-gray});
+    border-radius     : $border-radius;
+    background-color  : var(--global-code-background-color, #{$red-50});
+    color             : var(--global-link-color, #{$gray});
+    text-decoration   : none;
+    font-size         : 0.85em;
+    line-height       : 1.4;
+    transition        : $global-transition;
+
+    &:hover,
+    &:focus-visible {
+        background-color : var(--global-link-color, #{$gray});
+        border-color     : var(--global-link-color-hover, #{$gray});
+        color            : var(--global-button-text, #ffffff);
+        transform        : translateY(-1px);
+        box-shadow       : 0 2px 4px rgba(0, 0, 0, 0.12);
+        outline          : none;
+    }
+
+    &:focus-visible {
+        outline          : 2px solid var(--global-focus-ring-color, #bdc1c4);
+        outline-offset   : 2px;
+    }
+
+    &:active {
+        transform        : translateY(0);
+        box-shadow       : none;
+    }
+}
+
+/* Generic tag/category fallback for other markup conventions */
+.tag,
+.category,
+.taxonomy-item {
+    display           : inline-block;
+    padding           : 0.2em 0.6em;
+    border            : 1px solid var(--global-border-color, #{$lighter-gray});
+    border-radius     : $border-radius;
+    background-color  : var(--global-code-background-color, #{$red-50});
+    color             : var(--global-link-color, #{$gray});
+    text-decoration   : none;
+    font-size         : 0.85em;
+    transition        : $global-transition;
+
+    &:hover,
+    &:focus-visible {
+        background-color : var(--global-link-color, #{$gray});
+        border-color     : var(--global-link-color-hover, #{$gray});
+        color            : var(--global-button-text, #ffffff);
+        transform        : translateY(-1px);
+        box-shadow       : 0 2px 4px rgba(0, 0, 0, 0.12);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page__taxonomy-item,
+    .tag,
+    .category,
+    .taxonomy-item {
+        transition : none;
+
+        &:hover,
+        &:focus-visible {
+            transform : none;
+        }
+    }
+}
+
 

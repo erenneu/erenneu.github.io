@@ -46,9 +46,11 @@
           <p class="p">Submitted Date <pre class="language-python"><i>{{ post.submitted_date | date: "%Y-%m-%d"}}</i></pre></p>
           <p class="p">Accepted Date <pre class="language-python"><i>{{ post.accepted_date | date: "%Y-%m-%d"}}</i></pre></p>
           <p class="p">Published Date <pre class="language-python"><i>{{ post.date | date: "%Y-%m-%d"}}</i></pre></p>
-              <p class="p">WOS Accession No. <pre class="language-python"><i>{{ post.wos_acc_num }}</i></pre></p>
           {% if post.wos_acc_num  %}
               <p class="p">WOS Accession No. <pre class="language-python"><i>{{ post.wos_acc_num }}</i></pre></p>
+          {% endif %}
+          {% if post.wos_url  %}
+              <p class="p">WOS URL <pre class="language-python"><i>{{ post.wos_url }}</i></pre></p>
           {% endif %}
           
           <p class="p">Doi URL <pre class="language-python">https://doi.org/{{ post.doi }}</pre></p>

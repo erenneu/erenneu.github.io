@@ -52,3 +52,73 @@ html[data-theme="dark"] {
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$background-lighter};
 }
+
+/* ==========================================================================
+   BLUE THEME (DARK)
+   ========================================================================== */
+
+/* Same variable names as _blue.scss — only values differ */
+$blue-50    : #0a1626;   // darkest bg
+$blue-100   : #12233a;   // surface
+$blue-200   : #1b3252;   // raised surface / border
+$blue-300   : #2b4d7a;   // muted borders
+$blue-400   : #5c93c4;   // light accent
+$blue-500   : #4a8bd0;   // primary (brighter for dark bg)
+$blue-600   : #6aa3dd;   // hover
+$blue-700   : #8fbbe8;   // light link
+$blue-800   : #cfe2f7;   // text
+$blue-900   : #eef4fb;   // headings / strongest text
+
+$gray         : $blue-500;
+$dark-gray    : $blue-800;
+$darker-gray  : $blue-900;
+$light-gray   : $blue-400;
+$lighter-gray : $blue-200;
+
+$danger-color  : #ee5f5b;
+$info-color    : #2f7f93;
+$notice-color  : #7a8288;
+$success-color : #62c462;
+$warning-color : #f89406;
+
+$border-radius            : 4px;
+$box-shadow               : 0 1px 1px rgba(0, 0, 0, 0.5);
+$global-transition        : all 0.2s ease-in-out;
+$masthead-height          : 70px;
+$navicon-width            : 28px;
+$navicon-height           : 4px;
+$sidebar-link-max-width   : 250px;
+$sidebar-screen-min-width : 1024px;
+
+:root {
+    --global-base-color        : #{$blue-500};
+    --global-bg-color          : #{$blue-50};
+    --global-footer-bg-color   : #{$blue-100};
+    --global-border-color      : #{$blue-200};
+    --global-dark-border-color : #{$blue-300};
+    --global-code-background-color : #{$blue-100};
+    --global-code-text-color   : #{$blue-800};
+    --global-fig-caption-color : #{$blue-400};
+
+    --global-text-color        : #{$blue-800};
+    --global-text-color-light  : #{$blue-400};
+    --global-thead-color       : #{$blue-200};
+
+    --global-link-color          : #{$blue-600};
+    --global-link-color-hover    : #{$blue-700};
+    --global-link-color-visited  : #{$blue-500};
+    --global-link-color-active   : #{$blue-900};
+
+    --global-masthead-link-color       : #{$blue-700};
+    --global-masthead-link-color-hover : #{$blue-600};
+
+    --global-heading-color       : #{$blue-900};
+    --global-heading-hover-color : #{$blue-600};
+
+    --global-focus-ring-color : #{$blue-400};
+    --global-selection-bg     : #{$blue-300};
+    --global-selection-color  : #{$blue-900};
+    --global-button-bg        : #{$blue-500};
+    --global-button-bg-hover  : #{$blue-600};
+    --global-button-text      : #{$blue-50};
+}

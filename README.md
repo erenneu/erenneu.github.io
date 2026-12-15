@@ -8,6 +8,7 @@
 2. Duplicate the existed File and replace your new paper details with them
 3. Go to _include folder and change the ```_includes/archive-single.html```. Changing this file means changing the design of https://erenneu.github.io/publications/
 4. To change the each post interal page structure, visit ```_layouts/single.html```
+5. To update the home page design at  https://erenneu.github.io update the file ```_includes/recent-publications.html```
 
 ## Adding New Certificate
 1. Add new Images here ```images``` folder

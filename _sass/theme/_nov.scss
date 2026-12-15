@@ -1,27 +1,78 @@
+/* ==========================================================================
+   NOVEMBER THEME — PURPLE
+   ========================================================================== */
+
+/* ---------- Core palette ---------- */
+$purple-50    : #f6f1fb;
+$purple-100   : #e4d7f2;
+$purple-200   : #c9b3e5;
+$purple-300   : #7a5fa0;
+$purple-400   : #855bb3;
+$purple-500   : #6a3d9a;   // primary
+$purple-600   : #5c3487;
+$purple-700   : #4e2c73;
+$purple-800   : #31134f;
+$purple-900   : #240f3d;
+
+/* ---------- Semantic tokens ---------- */
+$gray         : $purple-500;
+$dark-gray    : $purple-800;
+$darker-gray  : $purple-900;
+$light-gray   : $purple-300;
+$lighter-gray : $purple-100;
+
+$danger-color  : #ee5f5b;
+$info-color    : #2f7f93;
+$notice-color  : #7a8288;
+$success-color : #62c462;
+$warning-color : #f89406;
+
+/* ---------- Layout settings (unchanged) ---------- */
+$border-radius            : 4px;
+$box-shadow               : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition        : all 0.2s ease-in-out;
+$masthead-height          : 70px;
+$navicon-width            : 28px;
+$navicon-height           : 4px;
+$sidebar-link-max-width   : 250px;
+$sidebar-screen-min-width : 1024px;
+
+/* ---------- Runtime CSS custom properties ---------- */
 :root {
-    --global-base-color        : #6a3d9a;
+    /* Base */
+    --global-base-color        : #{$purple-500};
     --global-bg-color          : #ffffff;
-    --global-footer-bg-color   : #f6f1fb;
-    --global-border-color      : #e4d7f2;
-    --global-dark-border-color : #c9b3e5;
-    --global-code-background-color : #f6f1fb;
-    --global-code-text-color   : #240f3d;
-    --global-fig-caption-color : #7a5fa0;
-    --global-text-color        : #31134f;
-    --global-text-color-light  : #7a5fa0;
-    --global-thead-color       : #e4d7f2;
-    --global-link-color        : #6a3d9a;
-    --global-link-color-hover  : #4e2c73;
-    --global-link-color-visited: #855bb3;
-    --global-link-color-active : #240f3d;
-    --global-masthead-link-color       : #4e2c73;
-    --global-masthead-link-color-hover : #6a3d9a;
-    --global-heading-color       : #31134f;
-    --global-heading-hover-color : #6a3d9a;
-    --global-focus-ring-color : #c9b3e5;
-    --global-selection-bg     : #e4d7f2;
-    --global-selection-color  : #240f3d;
-    --global-button-bg        : #6a3d9a;
-    --global-button-bg-hover  : #4e2c73;
+    --global-footer-bg-color   : #{$purple-50};
+    --global-border-color      : #{$purple-100};
+    --global-dark-border-color : #{$purple-200};
+    --global-code-background-color : #{$purple-50};
+    --global-code-text-color   : #{$purple-900};
+    --global-fig-caption-color : #{$purple-300};
+
+    /* Text */
+    --global-text-color        : #{$purple-800};
+    --global-text-color-light  : #{$purple-300};
+    --global-thead-color       : #{$purple-100};
+
+    /* Links */
+    --global-link-color          : #{$purple-500};
+    --global-link-color-hover    : #{$purple-700};
+    --global-link-color-visited  : #{$purple-400};
+    --global-link-color-active   : #{$purple-900};
+
+    /* Masthead / nav */
+    --global-masthead-link-color       : #{$purple-700};
+    --global-masthead-link-color-hover : #{$purple-500};
+
+    /* Headings */
+    --global-heading-color       : #{$purple-800};
+    --global-heading-hover-color : #{$purple-500};
+
+    /* Interactive extras */
+    --global-focus-ring-color : #{$purple-200};
+    --global-selection-bg     : #{$purple-100};
+    --global-selection-color  : #{$purple-900};
+    --global-button-bg        : #{$purple-500};
+    --global-button-bg-hover  : #{$purple-700};
     --global-button-text      : #ffffff;
 }

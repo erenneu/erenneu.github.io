@@ -46,8 +46,15 @@
             {% endif %}
             {% if pub.date %}
                , <strong style="color: #2c3e50;">Published Date</strong>  {{ pub.date | date: "%Y-%m-%d"}}
-            {% endif %}
-            
+            {% endif %}            
+          </div>
+          <div>
+            {% if  pub.wos_acc_num  %}
+              <p class="p">WOS Accession No. <pre class="language-python"><i>{{  pub.wos_acc_num }}</i></pre></p>
+          {% endif %}
+          {% if  pub.wos_url  %}
+              <p class="p">WOS URL <pre class="language-python"><i>{{  pub.wos_url }}</i></pre></p>
+          {% endif %}
           </div>
           
           <!-- DOI and Links -->

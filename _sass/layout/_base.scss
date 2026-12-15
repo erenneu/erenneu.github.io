@@ -845,3 +845,14 @@ h3:focus-visible, .h3:focus-visible {
 }
 
 
+
+img {
+    transition    : all 0.2s ease-in-out;
+    border-radius : 4px;
+
+    &:hover {
+        opacity   : 0.88;
+        transform : scale(1.02);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+}

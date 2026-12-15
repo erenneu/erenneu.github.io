@@ -1,0 +1,37 @@
+/* ==========================================================================
+   MWW THEME (才聚马尾·创享未来)
+   ========================================================================== */
+
+/* Color codes used for the theme */
+$gray                       : #3a5a8c;   // 主色调：沉稳的政务蓝
+$dark-gray                  : mix(#000, $gray, 40%);
+$darker-gray                : mix(#000, $gray, 60%);
+$light-gray                 : #8a9bb5;   // 浅蓝灰
+$lighter-gray               : mix(#fff, $gray, 90%);
+
+/* Color codes used for the site */
+$danger-color               : #ee5f5b;
+$info-color                 : #2f7f93;
+$notice-color               : #7a8288;
+$success-color              : #62c462;
+$warning-color              : #f89406;
+
+/* Default light theme for the site */
+:root {
+    --global-base-color                 : #{$gray};
+    --global-bg-color                   : #fff;
+    --global-footer-bg-color            : #f2f5f9;   // 略带蓝调的浅灰
+    --global-border-color               : #{$lighter-gray};
+    --global-dark-border-color          : #bdc1c4;
+    --global-code-background-color      : #fafafa;
+    --global-code-text-color            : #{$darker-gray};
+    --global-fig-caption-color          : mix(#fff, #{$dark-gray}, 25%);
+    --global-link-color                 : #1e6bb8;   // 链接蓝，与主色呼应
+    --global-link-color-hover           : mix(#000, #1e6bb8, 25%);
+    --global-link-color-visited         : mix(#fff, #1e6bb8, 25%);
+    --global-masthead-link-color        : #{$dark-gray};
+    --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);
+    --global-text-color                 : #{$dark-gray};
+    --global-text-color-light           : #{$light-gray};
+    --global-thead-color                : #{$lighter-gray};
+}

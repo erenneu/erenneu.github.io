@@ -9,8 +9,8 @@
  */
 // @import "theme/default";
 // @import "theme/dark";
-// @import "theme/{{ site.site_theme | default: 'default' }}";
-@import "theme/dec";
+@import "theme/{{ site.site_theme | default: 'default' }}";
+// @import "theme/dec";
 
 @import
     "vendor/breakpoint/breakpoint",

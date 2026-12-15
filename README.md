@@ -18,8 +18,8 @@
 
 ## Adding new CSS 
 1. Go to ```assets/css/main.scss``` . This is the main css file which is creating the main.css file which is loading in the file. Any chance that needs to be made in the website for dynamic use, it is recommended to use base.scss file. 
-2. I have added the many themes which can be changed directly in config.yml file with key ```site_theme```
-3. Create a file in the ```_sass/theme/_dec.scss``` with underscore at the start of the file name and keep all the keywords and then go to config.yml file na dcange hte key  ```site_theme```. This way your site will changed into different color. I have added some color shceme with montly based on colored name. This way, I can update monthly and change the color of the website.
+2. I have added the many themes which can be changed directly in config.yml file with key ```site_theme```. These values are jan feb mar oct nov dec etc. available in the folder ```_sass/theme```
+3. Create a file in the ```_sass/theme/_dec.scss``` with underscore at the start of the file name and keep all the keywords and then go to config.yml file na dcange hte key  ```site_theme```. This way your site will changed into different color. I have added some color shceme with montly based on colored name. This way, I can update monthly and change the color of the website. T
 4. Adding new css which should be run dynamically try the path ```_sass/layout/_base.scss```
 
 ## Adding New Theme Colors (Incompleted because I don't understand how .scss file in the asset is being converted into the css file and i could not find any configuration file to change)

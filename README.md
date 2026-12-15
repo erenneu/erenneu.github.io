@@ -19,7 +19,9 @@
 ## Adding new CSS 
 1. Go to ```assets/css/main.scss``` and add the new css in the bottom
 
-
+## Adding New Theme Colors
+1. Go to _config.yml and change the site_theme               to theme color without underscore
+2. Visit the _sass/theme/_blue.scss and duplicate the color scheme
 
 
 # Academic Pages

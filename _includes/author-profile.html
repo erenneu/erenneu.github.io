@@ -14,13 +14,31 @@
     {% endif %}
   </div>
 
+  <style>
+    .author__content {
+  display: flex;
+  flex-direction: column;   /* stack name and section vertically */
+  align-items: center;      /* center both horizontally */
+  gap: 8px;                 /* space between name and the block below */
+  text-align: center;
+}
+
+.author__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;                /* space between pronouns and bio */
+  flex-wrap: wrap;          /* lets bio wrap if long */
+}
+  </style>
+
   <div class="author__content">
-    <h3 class="" style="display: block">{{ author.name }}</h3>
-    <section class="author__container">
+  <h3 class="author__name">{{ author.name }}</h3>
+  <section class="author__container">
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
-    {% if author.bio %}<p class="author__bio" style="margin-left: 10px !important">{{ author.bio }}</p>{% endif %}
-    </section>
-  </div>
+    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+  </section>
+</div>
 
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse">Follow</button>

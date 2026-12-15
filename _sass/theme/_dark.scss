@@ -46,11 +46,20 @@ html[data-theme="dark"] {
     --global-link-color                 : #{$link};
     --global-link-color-hover           : #{$link-dark};
     --global-link-color-visited         : #{$link-light};
+    --global-link-color-active          : #{$link-dark};
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$background-light};
     --global-text-color                 : #{$text};
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$background-lighter};
+    --global-heading-color              : #{$text};
+    --global-heading-hover-color        : #{$background-light};
+    --global-focus-ring-color           : #{$link};
+    --global-selection-bg               : #{$background-light};
+    --global-selection-color            : #{$text};
+    --global-button-bg                  : #{$link};
+    --global-button-bg-hover            : #{$link-dark};
+    --global-button-text                : #ffffff;
 }
 
 /* ==========================================================================
@@ -90,7 +99,8 @@ $navicon-height           : 4px;
 $sidebar-link-max-width   : 250px;
 $sidebar-screen-min-width : 1024px;
 
-:root {
+/* Scoped to dark mode so it does NOT clobber the light Blue theme */
+html[data-theme="dark"] {
     --global-base-color        : #{$blue-500};
     --global-bg-color          : #{$blue-50};
     --global-footer-bg-color   : #{$blue-100};

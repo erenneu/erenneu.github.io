@@ -1,27 +1,78 @@
+/* ==========================================================================
+   SEPTEMBER THEME — SIENNA
+   ========================================================================== */
+
+/* ---------- Core palette ---------- */
+$sienna-50    : #fbf1ea;
+$sienna-100   : #f0d9c9;
+$sienna-200   : #ddb59b;
+$sienna-300   : #a17a63;
+$sienna-400   : #bc6b45;
+$sienna-500   : #a0522d;   // primary
+$sienna-600   : #8c4727;
+$sienna-700   : #773d21;
+$sienna-800   : #42220f;
+$sienna-900   : #33180c;
+
+/* ---------- Semantic tokens ---------- */
+$gray         : $sienna-500;
+$dark-gray    : $sienna-800;
+$darker-gray  : $sienna-900;
+$light-gray   : $sienna-300;
+$lighter-gray : $sienna-100;
+
+$danger-color  : #ee5f5b;
+$info-color    : #2f7f93;
+$notice-color  : #7a8288;
+$success-color : #62c462;
+$warning-color : #f89406;
+
+/* ---------- Layout settings (unchanged) ---------- */
+$border-radius            : 4px;
+$box-shadow               : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition        : all 0.2s ease-in-out;
+$masthead-height          : 70px;
+$navicon-width            : 28px;
+$navicon-height           : 4px;
+$sidebar-link-max-width   : 250px;
+$sidebar-screen-min-width : 1024px;
+
+/* ---------- Runtime CSS custom properties ---------- */
 :root {
-    --global-base-color        : #a0522d;
+    /* Base */
+    --global-base-color        : #{$sienna-500};
     --global-bg-color          : #ffffff;
-    --global-footer-bg-color   : #fbf1ea;
-    --global-border-color      : #f0d9c9;
-    --global-dark-border-color : #ddb59b;
-    --global-code-background-color : #fbf1ea;
-    --global-code-text-color   : #33180c;
-    --global-fig-caption-color : #a17a63;
-    --global-text-color        : #42220f;
-    --global-text-color-light  : #a17a63;
-    --global-thead-color       : #f0d9c9;
-    --global-link-color        : #a0522d;
-    --global-link-color-hover  : #773d21;
-    --global-link-color-visited: #bc6b45;
-    --global-link-color-active : #33180c;
-    --global-masthead-link-color       : #773d21;
-    --global-masthead-link-color-hover : #a0522d;
-    --global-heading-color       : #42220f;
-    --global-heading-hover-color : #a0522d;
-    --global-focus-ring-color : #ddb59b;
-    --global-selection-bg     : #f0d9c9;
-    --global-selection-color  : #33180c;
-    --global-button-bg        : #a0522d;
-    --global-button-bg-hover  : #773d21;
+    --global-footer-bg-color   : #{$sienna-50};
+    --global-border-color      : #{$sienna-100};
+    --global-dark-border-color : #{$sienna-200};
+    --global-code-background-color : #{$sienna-50};
+    --global-code-text-color   : #{$sienna-900};
+    --global-fig-caption-color : #{$sienna-300};
+
+    /* Text */
+    --global-text-color        : #{$sienna-800};
+    --global-text-color-light  : #{$sienna-300};
+    --global-thead-color       : #{$sienna-100};
+
+    /* Links */
+    --global-link-color          : #{$sienna-500};
+    --global-link-color-hover    : #{$sienna-700};
+    --global-link-color-visited  : #{$sienna-400};
+    --global-link-color-active   : #{$sienna-900};
+
+    /* Masthead / nav */
+    --global-masthead-link-color       : #{$sienna-700};
+    --global-masthead-link-color-hover : #{$sienna-500};
+
+    /* Headings */
+    --global-heading-color       : #{$sienna-800};
+    --global-heading-hover-color : #{$sienna-500};
+
+    /* Interactive extras */
+    --global-focus-ring-color : #{$sienna-200};
+    --global-selection-bg     : #{$sienna-100};
+    --global-selection-color  : #{$sienna-900};
+    --global-button-bg        : #{$sienna-500};
+    --global-button-bg-hover  : #{$sienna-700};
     --global-button-text      : #ffffff;
 }

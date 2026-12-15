@@ -1,27 +1,78 @@
+/* ==========================================================================
+   MARCH THEME — GREEN
+   ========================================================================== */
+
+/* ---------- Core palette ---------- */
+$green-50    : #eef8f1;
+$green-100   : #cfe8d8;
+$green-200   : #a8d4b8;
+$green-300   : #5a9b78;
+$green-400   : #45a874;
+$green-500   : #2e8b57;   // primary
+$green-600   : #267049;
+$green-700   : #1e6340;
+$green-800   : #143a26;
+$green-900   : #0d2a1a;
+
+/* ---------- Semantic tokens ---------- */
+$gray         : $green-500;
+$dark-gray    : $green-800;
+$darker-gray  : $green-900;
+$light-gray   : $green-300;
+$lighter-gray : $green-100;
+
+$danger-color  : #ee5f5b;
+$info-color    : #2f7f93;
+$notice-color  : #7a8288;
+$success-color : #62c462;
+$warning-color : #f89406;
+
+/* ---------- Layout settings (unchanged) ---------- */
+$border-radius            : 4px;
+$box-shadow               : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition        : all 0.2s ease-in-out;
+$masthead-height          : 70px;
+$navicon-width            : 28px;
+$navicon-height           : 4px;
+$sidebar-link-max-width   : 250px;
+$sidebar-screen-min-width : 1024px;
+
+/* ---------- Runtime CSS custom properties ---------- */
 :root {
-    --global-base-color        : #2e8b57;
+    /* Base */
+    --global-base-color        : #{$green-500};
     --global-bg-color          : #ffffff;
-    --global-footer-bg-color   : #eef8f1;
-    --global-border-color      : #cfe8d8;
-    --global-dark-border-color : #a8d4b8;
-    --global-code-background-color : #eef8f1;
-    --global-code-text-color   : #0d2a1a;
-    --global-fig-caption-color : #5a9b78;
-    --global-text-color        : #143a26;
-    --global-text-color-light  : #5a9b78;
-    --global-thead-color       : #cfe8d8;
-    --global-link-color        : #2e8b57;
-    --global-link-color-hover  : #1e6340;
-    --global-link-color-visited: #45a874;
-    --global-link-color-active : #0d2a1a;
-    --global-masthead-link-color       : #1e6340;
-    --global-masthead-link-color-hover : #2e8b57;
-    --global-heading-color       : #143a26;
-    --global-heading-hover-color : #2e8b57;
-    --global-focus-ring-color : #a8d4b8;
-    --global-selection-bg     : #cfe8d8;
-    --global-selection-color  : #0d2a1a;
-    --global-button-bg        : #2e8b57;
-    --global-button-bg-hover  : #1e6340;
+    --global-footer-bg-color   : #{$green-50};
+    --global-border-color      : #{$green-100};
+    --global-dark-border-color : #{$green-200};
+    --global-code-background-color : #{$green-50};
+    --global-code-text-color   : #{$green-900};
+    --global-fig-caption-color : #{$green-300};
+
+    /* Text */
+    --global-text-color        : #{$green-800};
+    --global-text-color-light  : #{$green-300};
+    --global-thead-color       : #{$green-100};
+
+    /* Links */
+    --global-link-color          : #{$green-500};
+    --global-link-color-hover    : #{$green-700};
+    --global-link-color-visited  : #{$green-400};
+    --global-link-color-active   : #{$green-900};
+
+    /* Masthead / nav */
+    --global-masthead-link-color       : #{$green-700};
+    --global-masthead-link-color-hover : #{$green-500};
+
+    /* Headings */
+    --global-heading-color       : #{$green-800};
+    --global-heading-hover-color : #{$green-500};
+
+    /* Interactive extras */
+    --global-focus-ring-color : #{$green-200};
+    --global-selection-bg     : #{$green-100};
+    --global-selection-color  : #{$green-900};
+    --global-button-bg        : #{$green-500};
+    --global-button-bg-hover  : #{$green-700};
     --global-button-text      : #ffffff;
 }

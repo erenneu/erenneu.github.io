@@ -111,7 +111,7 @@
   line-height: 1;
 
   @media (min-width: 57.8125em) {
-    display: block;
+    display: flex;
     width: 100%;
     padding-left: 0;
     padding-right: 0;
@@ -342,4 +342,11 @@
     padding: 2px 5px;
   }
 
+}
+
+@media (min-width: 80em) {
+    .sidebar {
+        /* max-width: 250px; */
+        /* padding-right: 0; */
+    }
 }

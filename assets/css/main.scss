@@ -277,3 +277,21 @@ figcaption {
 hr {
     border-color: var(--global-border-color);
 }
+
+
+
+
+/* ---- h3 zoom-on-hover ---- */
+h3, .h3 {
+    display: inline-block;          /* so transform actually affects layout box */
+    transform-origin: left center;  /* grow toward the right, not both sides */
+    transition: transform 0.2s ease-in-out,
+                color 0.2s ease-in-out;
+    will-change: transform;
+}
+
+h3:hover, .h3:hover,
+h3:focus-visible, .h3:focus-visible {
+    transform: scale(1.08);         /* ~8% bigger — tune 1.05–1.12 */
+    color: var(--global-heading-hover-color, var(--global-link-color-hover));
+}

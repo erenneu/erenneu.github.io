@@ -1,28 +1,78 @@
+/* ==========================================================================
+   FEBRUARY THEME — ROSE
+   ========================================================================== */
 
+/* ---------- Core palette ---------- */
+$rose-50    : #fbeef2;
+$rose-100   : #f2d3dc;
+$rose-200   : #e0aebd;
+$rose-300   : #a05a72;
+$rose-400   : #c45a78;
+$rose-500   : #b03a5b;   // primary
+$rose-600   : #962f4e;
+$rose-700   : #7d2740;
+$rose-800   : #4a1426;
+$rose-900   : #3a0f1e;
+
+/* ---------- Semantic tokens ---------- */
+$gray         : $rose-500;
+$dark-gray    : $rose-800;
+$darker-gray  : $rose-900;
+$light-gray   : $rose-300;
+$lighter-gray : $rose-100;
+
+$danger-color  : #ee5f5b;
+$info-color    : #2f7f93;
+$notice-color  : #7a8288;
+$success-color : #62c462;
+$warning-color : #f89406;
+
+/* ---------- Layout settings (unchanged) ---------- */
+$border-radius            : 4px;
+$box-shadow               : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition        : all 0.2s ease-in-out;
+$masthead-height          : 70px;
+$navicon-width            : 28px;
+$navicon-height           : 4px;
+$sidebar-link-max-width   : 250px;
+$sidebar-screen-min-width : 1024px;
+
+/* ---------- Runtime CSS custom properties ---------- */
 :root {
-    --global-base-color        : #b03a5b;
+    /* Base */
+    --global-base-color        : #{$rose-500};
     --global-bg-color          : #ffffff;
-    --global-footer-bg-color   : #fbeef2;
-    --global-border-color      : #f2d3dc;
-    --global-dark-border-color : #e0aebd;
-    --global-code-background-color : #fbeef2;
-    --global-code-text-color   : #3a0f1e;
-    --global-fig-caption-color : #a05a72;
-    --global-text-color        : #4a1426;
-    --global-text-color-light  : #a05a72;
-    --global-thead-color       : #f2d3dc;
-    --global-link-color        : #b03a5b;
-    --global-link-color-hover  : #7d2740;
-    --global-link-color-visited: #c45a78;
-    --global-link-color-active : #3a0f1e;
-    --global-masthead-link-color       : #7d2740;
-    --global-masthead-link-color-hover : #b03a5b;
-    --global-heading-color       : #4a1426;
-    --global-heading-hover-color : #b03a5b;
-    --global-focus-ring-color : #e0aebd;
-    --global-selection-bg     : #f2d3dc;
-    --global-selection-color  : #3a0f1e;
-    --global-button-bg        : #b03a5b;
-    --global-button-bg-hover  : #7d2740;
+    --global-footer-bg-color   : #{$rose-50};
+    --global-border-color      : #{$rose-100};
+    --global-dark-border-color : #{$rose-200};
+    --global-code-background-color : #{$rose-50};
+    --global-code-text-color   : #{$rose-900};
+    --global-fig-caption-color : #{$rose-300};
+
+    /* Text */
+    --global-text-color        : #{$rose-800};
+    --global-text-color-light  : #{$rose-300};
+    --global-thead-color       : #{$rose-100};
+
+    /* Links */
+    --global-link-color          : #{$rose-500};
+    --global-link-color-hover    : #{$rose-700};
+    --global-link-color-visited  : #{$rose-400};
+    --global-link-color-active   : #{$rose-900};
+
+    /* Masthead / nav */
+    --global-masthead-link-color       : #{$rose-700};
+    --global-masthead-link-color-hover : #{$rose-500};
+
+    /* Headings */
+    --global-heading-color       : #{$rose-800};
+    --global-heading-hover-color : #{$rose-500};
+
+    /* Interactive extras */
+    --global-focus-ring-color : #{$rose-200};
+    --global-selection-bg     : #{$rose-100};
+    --global-selection-color  : #{$rose-900};
+    --global-button-bg        : #{$rose-500};
+    --global-button-bg-hover  : #{$rose-700};
     --global-button-text      : #ffffff;
 }

@@ -50,10 +50,10 @@
           </div>
           <div>
             {% if  pub.wos_acc_num  %}
-              <strong style="color: #2c3e50;">WOS Accession No. </strong> {{  pub.wos_acc_num }}
+              <strong style="color: #2c3e50;">WOS Accession No. </strong> <span style="color: #7f8c8d; margin-right: 0.5rem;"> {{  pub.wos_acc_num }} </span>
           {% endif %}
           {% if  pub.wos_url  %}
-             <strong style="color: #2c3e50;"> WOS URL </strong> {{  pub.wos_url }}
+             <strong style="color: #2c3e50;"> WOS URL </strong> <a href="{{ pub.wos_url }}" style="color: #3498db; text-decoration: none;"> } <img src="https://webofscience.clarivate.cn/wos/static/favicon.png" height="10" width="10" /> WOS </a>
           {% endif %}
           </div>
           

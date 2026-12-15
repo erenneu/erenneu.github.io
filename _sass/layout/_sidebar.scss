@@ -23,7 +23,7 @@
     padding-top: $masthead-height;
   }
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     @include span(2 of 12);
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
@@ -62,7 +62,7 @@
 .sidebar__right {
   margin-bottom: 1em;
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     position: relative;
     float: right;
     width: $right-sidebar-width-narrow;
@@ -86,7 +86,7 @@
   // set width only, for non-square avatars
   // height: 36px;
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     display: block;
     width: auto;
     height: auto;
@@ -96,7 +96,7 @@
     max-width: 175px;
     border-radius: 50%;
 
-    @include breakpoint($large) {
+    @media (min-width: 57.8125em) {
       padding: 5px;
       border: 1px solid var(--global-border-color);
     }
@@ -110,7 +110,7 @@
   padding-right: 25px;
   line-height: 1;
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     display: block;
     width: 100%;
     padding-left: 0;
@@ -121,7 +121,7 @@
 .author__name {
   margin: 0;
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     margin-top: 10px;
     margin-bottom: 10px;
   }
@@ -141,7 +141,7 @@
 .author__pronouns {
   margin: 0;
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     margin-top: 10px;
     margin-bottom: 10px;
   }
@@ -150,7 +150,7 @@
 .author__bio {
   margin: 0;
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     margin-top: 10px;
     margin-bottom: 20px;
   }
@@ -171,14 +171,14 @@
     }
   }
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     display: block;
   }
 
   button {
     margin-bottom: 0;
 
-    @include breakpoint($large) {
+    @media (min-width: 57.8125em) {
       display: none;
     }
   }
@@ -198,7 +198,7 @@
   box-shadow: 0 0 10px rgba(#000, 0.25);
   cursor: default;
 
-  @include breakpoint($large) {
+  @media (min-width: 57.8125em) {
     display: block;
     position: relative;
     margin: 0;
@@ -220,7 +220,7 @@
     border-color: var(--global-border-color) transparent;
     z-index: 0;
 
-    @include breakpoint($large) {
+    @media (min-width: 57.8125em) {
       display: none;
     }
   }
@@ -237,7 +237,7 @@
     border-color: #fff transparent;
     z-index: 1;
 
-    @include breakpoint($large) {
+    @media (min-width: 57.8125em) {
       display: none;
     }
   }
@@ -267,57 +267,59 @@
    --------------------------------------------------------------------------
    Avatar on top, author info (name, pronouns, bio) and the icon row
    stacked beneath it, everything horizontally centered.
+   Only applies at desktop width (>= 57.8125em) to match the .page change.
    ========================================================================== */
 
-.sidebar .author__avatar,
-.sidebar .author__content,
-.sidebar .author__urls-wrapper {
-  display: block;
-  text-align: center;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Avatar on top, centered */
-.sidebar .author__avatar {
-  display: block;
-  width: 100%;
-  text-align: center;
-  margin-bottom: 0.75rem;
-}
-
-.sidebar .author__avatar img {
-  display: block;
-  margin: 0 auto;          /* centers the image */
-  border-radius: 50%;      /* keep the circular look; remove if you want square */
-  max-width: 175px;        /* match the theme's original cap */
-  height: auto;
-}
-
-/* Name / pronouns / bio on the next line, centered */
-.sidebar .author__content {
-  text-align: center;
-  padding: 0;
-}
-
-.sidebar .author__name,
-.sidebar .author__pronouns,
-.sidebar .author__bio {
-  text-align: center;
-  float: none;
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* URLs wrapper centered at all widths */
-.sidebar .author__urls-wrapper {
-  text-align: center;
-  float: none;
-}
-
-/* Keep the theme's mobile dropdown: only force the list visible on desktop */
 @media (min-width: 57.8125em) {
+
+  .sidebar .author__avatar,
+  .sidebar .author__content,
+  .sidebar .author__urls-wrapper {
+    display: block;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Avatar on top, centered */
+  .sidebar .author__avatar {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.75rem;
+  }
+
+  .sidebar .author__avatar img {
+    display: block;
+    margin: 0 auto;          /* centers the image */
+    border-radius: 50%;      /* keep the circular look; remove if you want square */
+    max-width: 175px;        /* match the theme's original cap */
+    height: auto;
+  }
+
+  /* Name / pronouns / bio on the next line, centered */
+  .sidebar .author__content {
+    text-align: center;
+    padding: 0;
+  }
+
+  .sidebar .author__name,
+  .sidebar .author__pronouns,
+  .sidebar .author__bio {
+    text-align: center;
+    float: none;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* URLs wrapper centered at desktop */
+  .sidebar .author__urls-wrapper {
+    text-align: center;
+    float: none;
+  }
+
+  /* Force the list visible and centered on desktop */
   .sidebar .author__urls {
     display: block;
     text-align: center;
@@ -326,17 +328,18 @@
     padding-left: 0;
     list-style: none;
   }
-}
 
-/* Icon row: sit side-by-side, centered, on all widths */
-.sidebar .author__urls li {
-  display: inline-block;
-  margin: 0 0.25rem;
-  white-space: nowrap;
-}
+  /* Icon row: sit side-by-side, centered */
+  .sidebar .author__urls li {
+    display: inline-block;
+    margin: 0 0.25rem;
+    white-space: nowrap;
+  }
 
-.sidebar .author__urls li a {
-  display: inline-block;   /* so icons sit side-by-side, not stacked */
-  margin-bottom: 0;
-  padding: 2px 5px;
+  .sidebar .author__urls li a {
+    display: inline-block;   /* so icons sit side-by-side, not stacked */
+    margin-bottom: 0;
+    padding: 2px 5px;
+  }
+
 }

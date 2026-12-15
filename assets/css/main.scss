@@ -328,3 +328,122 @@ h3:focus-visible, .h3:focus-visible {
     transform: scale(1.08);
     color: var(--global-heading-hover-color, var(--global-link-color-hover));
 }
+
+/* ---- .publication-item card ---- */
+.publication-item {
+    background-color: var(--global-bg-color);
+    padding: 1.75rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid var(--global-base-color);
+
+    transform-origin: left center;
+    transition: transform 0.2s ease-in-out,
+                box-shadow 0.2s ease-in-out,
+                border-color 0.2s ease-in-out,
+                color 0.2s ease-in-out;
+    will-change: transform;
+
+    &:hover,
+    &:focus-within {
+        transform: scale(1.08);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        border-left-color: var(--global-link-color-hover);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: box-shadow 0.2s ease-in-out, border-color 0.2s ease-in-out;
+
+        &:hover,
+        &:focus-within { transform: none; }
+    }
+}
+
+/* Title */
+.publication-item__title {
+    margin: 0;
+    transition: transform 0.2s ease-in-out, color 0.2s ease-in-out;
+    transform-origin: left center;
+
+    a {
+        color: inherit;
+        text-decoration: none;
+        font-size: 1.25rem;
+    }
+
+    &:hover a,
+    &:focus-visible a {
+        color: var(--global-heading-hover-color, var(--global-link-color-hover));
+    }
+}
+
+/* Authors */
+.publication-item__authors {
+    margin: 0.5rem 0;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+}
+
+/* Venue / dates */
+.publication-item__venue,
+.publication-item__dates {
+    margin: 0.75rem 0;
+    color: var(--global-text-color-light);
+
+    strong { color: var(--global-text-color); }
+}
+
+/* Links row */
+.publication-item__links {
+    margin: 0.75rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+
+    a {
+        color: var(--global-link-color);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s ease-in-out, transform 0.2s ease-in-out;
+
+        &:hover,
+        &:focus-visible {
+            color: var(--global-link-color-hover);
+            text-decoration: underline;
+        }
+
+        &:active {
+            color: var(--global-link-color-active, var(--global-link-color-hover));
+            transform: translateY(1px);
+        }
+    }
+}
+
+.publication-item__doi {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    span { font-weight: bold; }
+}
+
+.publication-links {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Abstract */
+.publication-item__abstract {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--global-border-color);
+
+    p {
+        margin: 0;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        color: var(--global-text-color);
+    }
+}

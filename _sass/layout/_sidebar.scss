@@ -10,21 +10,27 @@
   -webkit-transform: translate3d(0, 0 , 0);
           transform: translate3d(0, 0 , 0);
 
-  @include clearfix();
   margin-bottom: 1em;
+
+  &::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
 
   @media (orientation: portrait) {
     margin-top: 1em;
   }
 
-  @media screen and (min-width: $sidebar-screen-min-width) {
+  @media screen and (min-width: 57.8125em) {
     height: 100vh;
     overflow-y: auto;               // Add scrollbar if the sidebar is too long
-    padding-top: $masthead-height;
+    padding-top: 4.5em;             // was $masthead-height — adjust to your theme
   }
 
   @media (min-width: 57.8125em) {
-    @include span(2 of 12);
+    width: 16.6667%;                // was @include span(2 of 12)
+    float: left;
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
             transition: opacity 0.2s ease-in-out;
@@ -34,23 +40,23 @@
     }
   }
 
-  @include breakpoint($x-large) {
-    max-width: $sidebar-link-max-width;
+  @media (min-width: 80em) {
+    max-width: 250px;               // was $sidebar-link-max-width
     padding-right: 0;
   }
 
   h2, h3, h4, h5, h6 {
     margin-bottom: 0;
-    font-family: $sans-serif-narrow;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
 
   h3, h4 {
-    font-size: $type-size-5;
+    font-size: 1.125em;
   }
 
   p, li {
-    font-family: $sans-serif;
-    font-size: $type-size-6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 0.875em;
     line-height: 1.5;
   }
 
@@ -65,13 +71,13 @@
   @media (min-width: 57.8125em) {
     position: relative;
     float: right;
-    width: $right-sidebar-width-narrow;
-    margin-left: span(0.5 of 12);
+    width: 200px;                   // was $right-sidebar-width-narrow
+    margin-left: 4.1667%;           // was span(0.5 of 12)
     z-index: 10;
   }
 
-  @include breakpoint($x-large) {
-    width: $right-sidebar-width;
+  @media (min-width: 80em) {
+    width: 300px;                   // was $right-sidebar-width
   }
 }
 
@@ -111,7 +117,7 @@
   line-height: 1;
 
   @media (min-width: 57.8125em) {
-    display: flex;
+    display: block;
     width: 100%;
     padding-left: 0;
     padding-right: 0;
@@ -127,8 +133,8 @@
   }
 }
 .sidebar .author__name {
-  font-family: $sans-serif;
-  font-size: $type-size-5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.125em;
 }
 
 .sidebar .author__desktop {
@@ -160,7 +166,7 @@
   position: relative;
   display: table-cell;
   vertical-align: middle;
-  font-family: $sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   z-index: 10;
   position: relative;
   cursor: pointer;
@@ -192,7 +198,7 @@
   padding: 10px;
   list-style-type: none;
   border: 1px solid var(--global-border-color);
-  border-radius: $border-radius;
+  border-radius: 4px;               // was $border-radius
   background: var(--global-bg-color);
   z-index: -1;
   box-shadow: 0 0 10px rgba(#000, 0.25);
@@ -253,7 +259,7 @@
     padding-top: 2px;
     padding-bottom: 2px;
     color: inherit;
-    font-size: $type-size-5;
+    font-size: 1.125em;
     text-decoration: none;
 
     &:hover {
@@ -263,19 +269,29 @@
 }
 
 /*
-   Centered author profile
+   Centered author profile + custom sidebar items
    --------------------------------------------------------------------------
    Avatar on top, author info (name, pronouns, bio) and the icon row
    stacked beneath it, everything horizontally centered.
-   Only applies at desktop width (>= 57.8125em) to match the .page change.
+   Also centers the custom page.sidebar[] images / titles / text rendered
+   by _includes/sidebar.html.
    ========================================================================== */
 
 @media (min-width: 57.8125em) {
 
+  .sidebar {
+    width: 100%;
+    float: left;
+    margin-right: 1.6949152542%;
+    opacity: 1;
+    -webkit-transition: opacity 0.2s ease-in-out;
+            transition: opacity 0.2s ease-in-out;
+  }
+
   .sidebar .author__avatar,
   .sidebar .author__content,
   .sidebar .author__urls-wrapper {
-    display: block;
+    display: flex;
     text-align: center;
     margin-left: auto;
     margin-right: auto;
@@ -342,11 +358,43 @@
     padding: 2px 5px;
   }
 
+  /* Custom sidebar items from _includes/sidebar.html */
+  .sidebar > img,
+  .sidebar > h3,
+  .sidebar > p,
+  .sidebar > div {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .sidebar > img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 0.75rem;
+  }
+
+  .sidebar > h3 {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .sidebar > p {
+    margin-bottom: 1rem;
+  }
 }
 
 @media (min-width: 80em) {
     .sidebar {
         /* max-width: 250px; */
         /* padding-right: 0; */
+    }
+}
+
+
+@media (min-width: 57.8125em) {
+    .sidebar .author__avatar, .sidebar .author__content, .sidebar .author__urls-wrapper {
+        display: flex;
     }
 }

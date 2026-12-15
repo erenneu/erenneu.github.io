@@ -6,7 +6,7 @@
 ## Adding New Publication 
 1. Go to the _publication folder
 2. Duplicate the existed File and replace your new paper details with them
-3. Go to _include folder and change the ```_includes/archive-single.html```
+3. Go to _include folder and change the ```_includes/archive-single.html```. Changing this file means changing the design of https://erenneu.github.io/publications/
 4. To change the each post interal page structure, visit ```_layouts/single.html```
 
 ## Adding New Certificate

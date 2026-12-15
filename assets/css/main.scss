@@ -14,6 +14,7 @@
     "themes",
     "theme/default",
     "theme/dark",
+    "theme/blue",
 
     "include/mixins",
     "vendor/susy/susy",
@@ -112,4 +113,168 @@
     }
 }
 
+/* ==========================================================================
+   GLOBAL TEXT / ELEMENTS
+   ========================================================================== */
 
+body {
+    color: var(--global-text-color);
+    background-color: var(--global-bg-color);
+}
+
+p,
+li,
+dd,
+dt,
+blockquote {
+    color: var(--global-text-color);
+}
+
+/* Headings — all levels */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    color: var(--global-heading-color);
+    transition: var(--global-transition);
+
+    &:hover {
+        color: var(--global-heading-hover-color);
+    }
+}
+
+/* ==========================================================================
+   LINKS — all states
+   ========================================================================== */
+
+a {
+    color: var(--global-link-color);
+    transition: var(--global-transition);
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+        color: var(--global-link-color-hover);
+        text-decoration: underline;
+    }
+
+    &:visited {
+        color: var(--global-link-color-visited);
+    }
+
+    /* Click / active state */
+    &:active {
+        color: var(--global-link-color-active);
+        text-decoration: underline;
+        transform: translateY(1px);
+    }
+
+    /* Keyboard focus ring */
+    &:focus-visible {
+        outline: 2px solid var(--global-focus-ring-color);
+        outline-offset: 2px;
+        border-radius: var(--border-radius);
+    }
+}
+
+/* ==========================================================================
+   MASTHEAD / NAVIGATION
+   ========================================================================== */
+
+.masthead {
+    background-color: var(--global-bg-color);
+    border-bottom: 1px solid var(--global-border-color);
+
+    a {
+        color: var(--global-masthead-link-color);
+
+        &:hover,
+        &:focus {
+            color: var(--global-masthead-link-color-hover);
+        }
+
+        &:active {
+            color: var(--global-link-color-active);
+        }
+    }
+}
+
+/* ==========================================================================
+   BUTTONS / INTERACTIVE
+   ========================================================================== */
+
+.btn,
+button,
+input[type="submit"],
+input[type="button"] {
+    background-color: var(--global-button-bg);
+    color: var(--global-button-text);
+    border: 1px solid var(--global-button-bg);
+    border-radius: var(--border-radius);
+    transition: var(--global-transition);
+
+    &:hover,
+    &:focus {
+        background-color: var(--global-button-bg-hover);
+        border-color: var(--global-button-bg-hover);
+        color: var(--global-button-text);
+    }
+
+    &:active {
+        transform: translateY(1px);
+        background-color: var(--global-link-color-active);
+    }
+}
+
+/* ==========================================================================
+   TABLES / CODE / BLOCKQUOTES
+   ========================================================================== */
+
+thead {
+    background-color: var(--global-thead-color);
+}
+
+th, td {
+    border-color: var(--global-border-color);
+}
+
+code, pre {
+    background-color: var(--global-code-background-color);
+    color: var(--global-code-text-color);
+    border-radius: var(--border-radius);
+}
+
+blockquote {
+    border-left: 4px solid var(--global-base-color);
+    color: var(--global-text-color-light);
+}
+
+figcaption {
+    color: var(--global-fig-caption-color);
+}
+
+/* ==========================================================================
+   SELECTION & FOCUS
+   ========================================================================== */
+
+::selection {
+    background-color: var(--global-selection-bg);
+    color: var(--global-selection-color);
+}
+
+:focus-visible {
+    outline: 2px solid var(--global-focus-ring-color);
+    outline-offset: 2px;
+}
+
+/* ==========================================================================
+   FOOTER / BORDERS
+   ========================================================================== */
+
+.page__footer {
+    background-color: var(--global-footer-bg-color);
+    border-top: 1px solid var(--global-border-color);
+    color: var(--global-text-color-light);
+}
+
+hr {
+    border-color: var(--global-border-color);
+}

@@ -15,7 +15,7 @@ issue:
 pages: ''
 publisher: 'Nature'
 wos_acc_num: 'WOS:001959456900011'
-wos_url: 'https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001591361300001'
+wos_url: 'https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001959456900011'
 doi: 10.1038/s41598-026-68601-8
 codeurl:
 slidesurl:
